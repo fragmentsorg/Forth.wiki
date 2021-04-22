@@ -1,7 +1,8 @@
 API endpoint to retrieve merkle proof.
 
 ```
-"https://web-api.ampleforth.org/eth/forth-claim-proof?wallet=[ETH_WALLET_ADDRESS]"
+ETH_WALLET_ADDRESS = "0x...".toLowerCase()
+`https://d2jx5y4b0ix99i.cloudfront.net/${ETH_WALLET_ADDRESS}.json`
 
 # Response
 {
