@@ -5,7 +5,7 @@ ETH_WALLET_ADDRESS = "0x...".toLowerCase()
 `https://d2jx5y4b0ix99i.cloudfront.net/${ETH_WALLET_ADDRESS}.json`
 
 # Response
-{
+r = {
    "rootNode":"0x54e9370868bb4d5e991c185b3df7c69435632ba359b165d50f2b2f1795312929",
    "leafNode":"0x811fb67ea96d4c5cfbda3814ade2cb25aab2549cf3a9096f623f1dbc5c59f1e2",
    "path":[
@@ -33,4 +33,13 @@ ETH_WALLET_ADDRESS = "0x...".toLowerCase()
       "amount":"2806247940634586200"
    }
 }
+```
+
+Claiming with merkle proof
+
+```
+Claim contract: https://etherscan.io/address/0xF497b83CfBd31E7Ba1Ab646F3B50aE0aF52d03A1
+
+* Check if the wallet has claimed: contract.isClaimed(r.leafData.index)
+* Claim for wallet: contract.claim(r.leafData.index, r.leafData.account, r.leafData.amount, r.path)
 ```
