@@ -33,5 +33,4 @@ ETH_WALLET_ADDRESS = "0x...".toLowerCase()
       "amount":"2806247940634586200"
    }
 }
-
 ```
